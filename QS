@@ -1,0 +1,20 @@
+QS1 : 
+
+    Langage Interprété: Le code JavaScript est exécuté directement par le navigateur,sans nécessiter une étape de compilation préalable.
+    Orienté objet : Il utilise un model basé sur des prototypes pour créer des objets réutilisables.
+QS2: 
+
+    Outils de développement: Éditeur de code Outils pour tester et exécuter
+    Outils pour tester et exécuter : Node.js ,Gestionnaire de paquets (npm ou yarn);
+QS3: 
+    1 : document.getElementById("demo").innerHTML = "Bonjour !!";
+    2 : function MyFunction(parm1, parm2, ...).
+        function MyFunction().
+QS4 : 
+    1 : ECMAScript (ES)
+        C’est la spécification standard du langage JavaScript.Elle définit la syntaxe, les types de données, les opérateurs, les objets de base (Array, Object, String…), etc.
+    2 : Définition :
+        C’est une interface de programmation qui représente une page web comme une arborescence d’objets.
+    3 :  V8
+        C’est le moteur JavaScript développé par Google.Intégré dans Chrome et Node.js, il exécute le code JavaScript en le compilant directement en code machine pour être très rapide.
+
